@@ -1,0 +1,25 @@
+{
+  "name": "ualias-api",
+  "version": "1.0.50",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "bun run --watch src/index.ts",
+    "ngrok": "ngrok http --url=stunning-legally-seagull.ngrok-free.app 3000"
+  },
+  "dependencies": {
+    "elysia": "latest",
+    "prettier": "^3.4.2",
+    "uuid": "^11.0.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "bun-types": "latest",
+    "eslint": "^9.18.0",
+    "typescript-eslint": "^8.21.0"
+  },
+  "module": "src/index.js",
+  "type": "module",
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
